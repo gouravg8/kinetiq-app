@@ -175,6 +175,23 @@ module.exports = {
           info: 'rgb(var(--color-indicator-info)/<alpha-value>)',
           error: 'rgb(var(--color-indicator-error)/<alpha-value>)',
         },
+        'primary-black': '#0a0a0a',
+        'secondary-black': '#1a1a1a',
+        'card-black': '#2a2a2a',
+        'border-black': '#3a3a3a',
+
+        'primary-yellow': '#fb0',
+        'secondary-yellow': '#fbbf24',
+        'light-yellow': '#fef3c7',
+        'dark-yellow': '#d97706',
+
+        'text-primary': '#ffffff',
+        'text-secondary': '#d1d5db',
+        'text-muted': '#9ca3af',
+
+        'success-green': '#10b981',
+        'danger-red': '#ef4444',
+        'warning-orange': '#f97316',
       },
       fontFamily: {
         heading: undefined,
