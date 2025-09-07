@@ -1,4 +1,5 @@
 import { FontAwesome6 } from "@expo/vector-icons";
+import { Dumbbell } from "lucide-react-native";
 import React from 'react';
 import { Image, Pressable, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -25,8 +26,8 @@ export function Header({
                 {/* Left: Brand */}
                 <View className="flex-row items-center gap-3">
                     {/* Logo: yellow square with dumbbell icon */}
-                    <View className="items-center justify-center rounded-sm bg-primary-yellow h-9 w-9">
-                        <FontAwesome6 name="dumbbell" size={18} color="#111827" />
+                    <View className="items-center justify-center rounded-lg bg-primary-yellow h-9 w-9">
+                        <Dumbbell size={18} color="#111827" />
                     </View>
 
                     <View className="flex-col">

@@ -1,4 +1,6 @@
 import { DayCard } from '@/components/main/DayCard';
+import { StatCard } from '@/components/main/StatCard';
+import { BarChart3, CalendarDays, Dumbbell, Flame } from 'lucide-react-native';
 import { ScrollView, View } from 'react-native';
 
 
@@ -17,6 +19,24 @@ export default function HomeScreen() {
             count={7}
           />
         ))}
+
+        <View className="flex-row flex-wrap" style={{ gap: 12 }}>
+          <View style={{ flexBasis: '48%', flexGrow: 1 }}>
+            <StatCard label="This Week" value="0 / 7" icon={CalendarDays} />
+          </View>
+
+          <View style={{ flexBasis: '48%', flexGrow: 1 }}>
+            <StatCard label="Streak" value="0 days" icon={Flame} />
+          </View>
+
+          <View style={{ flexBasis: '48%', flexGrow: 1 }}>
+            <StatCard label="Total Workouts" value="6" icon={Dumbbell} />
+          </View>
+
+          <View style={{ flexBasis: '48%', flexGrow: 1 }}>
+            <StatCard label="This Month" value="3" icon={BarChart3} />
+          </View>
+        </View>
       </ScrollView>
     </View>
   );
